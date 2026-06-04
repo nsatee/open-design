@@ -1,0 +1,40 @@
+{
+  "candidateId": "37670a93-e20a-48a3-b5e8-0614db534173",
+  "projectId": "ds-a-local-influencer-marketing-design-system",
+  "runId": "a7b8c7c1-4299-4de2-9666-bfc86bb5cc82",
+  "conversationId": "1be8ec2a-bf61-4258-aded-b39661088c87",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1780542677258
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 15680,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 10928,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 5712,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 9414,
+      "copied": true
+    }
+  ]
+}
