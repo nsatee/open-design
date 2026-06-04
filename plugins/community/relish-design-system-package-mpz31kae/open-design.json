@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "relish-design-system-package-mpz31kae",
+  "title": "Relish — Design System Package",
+  "version": "0.1.0",
+  "description": "--- name: relish-design-system description: Relish — a complete Open Design design system package for the local influencer marketing platform. Includes canonical DESIGN.md, colors_and_type.css, preview cards, source-evid",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
